@@ -1,0 +1,68 @@
+<header>
+
+  <nav class="navbar">
+
+    <div class="logo">
+      <img src="Mark.png" alt="HomePro">
+      <h2>HomePro</h2>
+    </div>
+
+    <!-- Desktop Menu -->
+    <ul class="nav-menu">
+      <li><a href="#">About Us</a></li>
+      <li><a href="#">Services</a></li>
+      <li><a href="#">Our Blog</a></li>
+      <li><a href="#">Contact</a></li>
+    </ul>
+
+    <!-- Desktop Service -->
+    <div class="service-info">
+      <span class="status-dot"></span>
+      <span>24 Hour Services</span>
+    </div>
+
+    <!-- Mobile Toggle -->
+    <button class="menu-btn" (click)="toggleMenu()">
+      ☰
+    </button>
+
+  </nav>
+
+  <!-- Overlay -->
+  <div
+    class="overlay"
+    *ngIf="menuOpen"
+    (click)="toggleMenu()">
+  </div>
+
+  <!-- Mobile Sidebar -->
+  <div class="mobile-sidebar" [class.show]="menuOpen">
+
+    <div class="sidebar-header">
+
+      <div class="logo">
+        <img src="Mark.png" alt="HomePro">
+        <h2>HomePro</h2>
+      </div>
+
+      <button class="close-btn" (click)="toggleMenu()">
+        ✕
+      </button>
+
+    </div>
+
+    <ul class="mobile-menu">
+      <li><a href="#">About Us</a></li>
+      <li><a href="#">Services</a></li>
+      <li><a href="#">Our Blog</a></li>
+      <li><a href="#">Contact</a></li>
+    </ul>
+
+    <div class="mobile-service">
+      <span class="status-dot"></span>
+      <span>24 Hour Services</span>
+    </div>
+
+  </div>
+
+</header>
